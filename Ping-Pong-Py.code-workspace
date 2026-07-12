@@ -1,0 +1,18 @@
+{
+    "folders": [
+		{
+			"name": " ",
+			"path": "../../../Users/Willy/.vscode/extensions/algoritmika.algopython-20260708.132100.0/temp"
+		},
+		{
+			"path": "."
+		}
+	],
+    "settings": {
+        "breadcrumbs.enabled": false,
+        "files.hotExit": "on",
+        "window.restoreWindows": "none",
+        "workbench.editor.tabCloseButton": "off",
+        "workbench.editor.tabActionCloseVisibility": false
+    }
+}
